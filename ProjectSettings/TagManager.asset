@@ -12,8 +12,8 @@ TagManager:
   - Water
   - UI
   - Ground
-  - 
-  - 
+  - Player
+  - Enemy
   - 
   - 
   - 
@@ -43,6 +43,12 @@ TagManager:
     locked: 0
   - name: Ground
     uniqueID: 3561088153
+    locked: 0
+  - name: Chest
+    uniqueID: 2919568845
+    locked: 0
+  - name: Ememy
+    uniqueID: 3977438821
     locked: 0
   - name: Player
     uniqueID: 3025685927
